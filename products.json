@@ -1,0 +1,22 @@
+{
+  "atualizado_em": "2026-12-02",
+  "fonte": "Biblioteca de Links de Afiliado (somente status ATIVO)",
+  "categorias": [
+    { "id": "cozinha", "nome": "Cozinha", "descricao": "Preparo mais rápido e bancada organizada." },
+    { "id": "limpeza", "nome": "Limpeza", "descricao": "Menos esforço na faxina do dia a dia." },
+    { "id": "organizacao", "nome": "Organização", "descricao": "Cada coisa no seu lugar." }
+  ],
+  "produtos": [
+    {
+      "id": "SHP-0001",
+      "categoria": "cozinha",
+      "nome": "Cortador de legumes multifuncional (14 a 16 em 1)",
+      "beneficio": "Fatia, rala e corta em cubos com lâminas trocáveis. Ajuda a adiantar o preparo de saladas e refogados.",
+      "dicas": ["Lave as lâminas logo após o uso", "Use o protetor de mão para cortes finos"],
+      "plataforma": "Shopee",
+      "link": "https://s.shopee.com.br/9V3MIPSdE5",
+      "ativo": true,
+      "validado_em": "2026-12-02"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+#!/usr/bin/env python3
+"""Sincroniza site/products.json com a Biblioteca de Links (Google Sheets).
+
+Uso: python3 sync_from_library.py linhas.json site/products.json
+linhas.json = saída de get_values (lista de linhas, 1ª é o cabeçalho).
+Regras: produto só fica ativo se a linha da biblioteca tiver status começando
+com "ATIVO" e link_afiliado de domínio de afiliado permitido. Não cria produtos
+novos (texto e categoria são curados à mão); só desativa/reativa e atualiza link.
+"""
+import json, re, sys, datetime
+OK = re.compile(r'^https://(s\.shopee\.com\.br|shope\.ee|meli\.la|mercadolivre\.com/sec)/')
+rows = json.load(open(sys.argv[1]))
+rows = rows.get('values', rows) if isinstance(rows, dict) else rows
+head, *data = rows
+lib = {r[0]: dict(zip(head, r + [''] * (len(head) - len(r)))) for r in data if r}
+path = sys.argv[2]
+site = json.load(open(path))
+mud = []
+for p in site['produtos']:
+    l = lib.get(p['id'])
+    novo = bool(l) and l['status'].upper().startswith('ATIVO') and bool(OK.match(l['link_afiliado'].strip()))
+    if l and novo and l['link_afiliado'].strip() != p['link']:
+        p['link'] = l['link_afiliado'].strip(); mud.append(f"{p['id']}: link atualizado")
+    if p.get('ativo') != novo:
+        p['ativo'] = novo; mud.append(f"{p['id']}: ativo={novo}")
+if mud:
+    site['atualizado_em'] = datetime.date.today().isoformat()
+    json.dump(site, open(path, 'w'), ensure_ascii=False, indent=2)
+print('\n'.join(mud) or 'sem mudanças')
