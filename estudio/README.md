@@ -1,0 +1,14 @@
+# Estúdio de vídeo (gratuito, roda na nuvem)
+
+Gera vídeos verticais **1080x1920, 9:16, 30 fps, H.264 + AAC** com a identidade da Casa Prática Lab.
+
+1. `bash estudio/setup.sh` (uma vez por sessão): instala a narração Piper e a voz pt_BR faber (dataset CC0).
+2. Escreva `estudio/roteiros/<ID>.json` (modelo em `render.py`): gancho → problema → solução → benefícios → CTA.
+   - `midia`: somente vídeo/foto **própria ou autorizada** (filmagem do Thales, imagem oficial da API de afiliados). Nunca baixar imagens de lojas.
+   - `tags`: "Publicidade" quando houver link/produto de afiliado; "Voz gerada por IA" quando houver narração.
+3. `python3 estudio/render.py estudio/roteiros/<ID>.json estudio/saida/<ID>.mp4` (~20 s por vídeo de 15 s).
+4. Confira quadros e áudio. Publique o arquivo em `m/<ID>.mp4` no branch `gh-pages`
+   (URL: https://thales0408.github.io/casa-pratica-vitrine/m/<ID>.mp4) e agende no Metricool com essa URL.
+   Marque `isAigc`/`isAiGenerated` quando houver voz ou imagem gerada por IA.
+
+Áreas seguras: textos ficam fora das bordas direita (botões do TikTok/Reels) e inferior (legenda da rede).

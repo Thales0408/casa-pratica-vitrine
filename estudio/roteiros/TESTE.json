@@ -1,0 +1,10 @@
+{
+  "id": "TESTE",
+  "tags": ["Voz gerada por IA"],
+  "cenas": [
+    {"titulo": "Sem tempo pro *jantar*?", "narracao": "Chega a noite e não dá tempo de cozinhar?", "min": 2.2},
+    {"titulo": "Corte tudo *no domingo*", "narracao": "Corte os legumes de uma vez no domingo e guarde em potes fechados na geladeira."},
+    {"titulo": "Na semana, *só monta*", "narracao": "Durante a semana, é só montar o prato em poucos minutos."}
+  ],
+  "final": {"titulo": "Casa Prática Lab", "cta": "Salve para lembrar", "sub": "@casapraticalab_", "narracao": "Salve este vídeo e siga a Casa Prática Lab.", "dur": 3.0}
+}

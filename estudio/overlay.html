@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Brand;src:local("Inter Display Bold"),local("InterDisplay-Bold"),local("Inter Bold");font-weight:800}
+@font-face{font-family:BrandText;src:local("Inter SemiBold"),local("Inter-SemiBold"),local("Inter Medium");font-weight:600}
+:root{--green:#2F5D50;--cream:#F6F1E9;--terra:#D98B5F;--ink:#1F2A26}
+html,body{margin:0;width:1080px;height:1920px;background:transparent;overflow:hidden;font-family:BrandText,Inter,sans-serif}
+.layer{position:absolute;inset:0}
+.full{position:absolute;inset:0;background:var(--green)}
+.head{position:absolute;left:84px;right:170px;top:300px;font-family:Brand,Inter,sans-serif;font-weight:800;color:var(--cream);font-size:118px;line-height:1.02;letter-spacing:-2px;text-shadow:0 6px 28px rgba(0,0,0,.35)}
+.head.dark{color:var(--ink);text-shadow:none}
+.head .hl{background:var(--terra);color:#fff;padding:0 18px;border-radius:18px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.cap{position:absolute;left:70px;right:170px;bottom:430px;text-align:center}
+.cap span{display:inline;background:rgba(20,26,24,.82);color:#fff;font-size:58px;line-height:1.38;font-weight:600;padding:8px 20px;border-radius:14px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.cap b{color:#FFC59E}
+.tag{position:absolute;left:60px;top:120px;display:flex;gap:14px}
+.tag i{font-style:normal;font-size:34px;font-weight:600;color:#fff;background:rgba(20,26,24,.7);padding:10px 20px;border-radius:999px}
+.brand{position:absolute;right:60px;top:120px;font-size:34px;font-weight:600;color:#fff;background:var(--green);padding:10px 22px;border-radius:999px}
+.end{position:absolute;inset:0;background:var(--green);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:var(--cream);gap:40px;padding:0 90px}
+.end .logo{width:200px;height:200px}
+.end .t1{font-family:Brand,Inter,sans-serif;font-weight:800;font-size:104px;line-height:1.05}
+.end .t2{font-size:56px;font-weight:600;background:var(--terra);color:#fff;padding:22px 44px;border-radius:24px}
+.end .t3{font-size:40px;opacity:.85}
+</style></head>
+<body>
+<div id="root" class="layer"></div>
+<script>
+// window.SPEC is injected: {dur, scenes:[{t0,t1,kind,head,headDark,caps:[{t0,t1,text}],bg}], tags:[...], end:{t0,title,cta,sub}}
+const root=document.getElementById('root');
+const esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+const ease=x=>1-Math.pow(1-Math.min(Math.max(x,0),1),3);
+const fmt=s=>esc(s).replace(/\*(.+?)\*/g,'<span class="hl">$1</span>');
+const fmtCap=s=>esc(s).replace(/\*(.+?)\*/g,'<b>$1</b>');
+window.renderAt=function(t){
+  const S=window.SPEC; let h='';
+  for(const sc of S.scenes){
+    if(t<sc.t0||t>=sc.t1) continue;
+    const lt=t-sc.t0, k=ease(lt/0.35), out=ease((t-(sc.t1-0.25))/0.25);
+    if(sc.bg==='solid') h+='<div class="full"></div>';
+    if(sc.head){const y=(1-k)*60, o=k*(1-out);
+      h+=`<div class="head${sc.headDark?' dark':''}" style="opacity:${o};transform:translateY(${y}px) scale(${0.94+0.06*k})">${fmt(sc.head)}</div>`;}
+    for(const c of sc.caps||[]){ if(t<c.t0||t>=c.t1) continue; const kc=ease((t-c.t0)/0.18);
+      h+=`<div class="cap" style="opacity:${kc};transform:translateY(${(1-kc)*24}px)"><span>${fmtCap(c.text)}</span></div>`;}
+  }
+  const E=S.end;
+  if(E && t>=E.t0){const k=ease((t-E.t0)/0.4), k2=ease((t-E.t0-0.35)/0.4), k3=ease((t-E.t0-0.7)/0.4);
+    h+=`<div class="end" style="clip-path:inset(${(1-k)*100}% 0 0 0)">
+      <svg class="logo" viewBox="0 0 64 64" style="opacity:${k2}"><rect width="64" height="64" rx="16" fill="#F6F1E9"/><path d="M14 34 32 18l18 16v14a2 2 0 0 1-2 2H16a2 2 0 0 1-2-2z" fill="#2F5D50"/><rect x="27" y="37" width="10" height="13" rx="2" fill="#D98B5F"/></svg>
+      <div class="t1" style="opacity:${k2};transform:translateY(${(1-k2)*40}px)">${esc(E.title)}</div>
+      <div class="t2" style="opacity:${k3};transform:scale(${0.9+0.1*k3})">${esc(E.cta)}</div>
+      <div class="t3" style="opacity:${k3}">${esc(E.sub||'')}</div></div>`;}
+  if(!E || t<E.t0){
+    if((S.tags||[]).length) h+='<div class="tag">'+S.tags.map(x=>`<i>${esc(x)}</i>`).join('')+'</div>';
+    h+='<div class="brand">Casa Prática Lab</div>';
+  }
+  root.innerHTML=h; return h;
+};
+</script></body></html>
