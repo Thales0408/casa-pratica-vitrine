@@ -12,3 +12,9 @@ Gera vídeos verticais **1080x1920, 9:16, 30 fps, H.264 + AAC** com a identidade
    Marque `isAigc`/`isAiGenerated` quando houver voz ou imagem gerada por IA.
 
 Áreas seguras: textos ficam fora das bordas direita (botões do TikTok/Reels) e inferior (legenda da rede).
+
+## Controle de qualidade (obrigatório antes de agendar)
+`python3 estudio/qa.py estudio/saida/<ID>.mp4 estudio/roteiros/<ID>.json` precisa terminar com `"ok": true`.
+Ele barra: resolução ≠ 1080x1920, fps ≠ 30, sem áudio/mudo, duração fora de 8–60 s, narração sem aviso de IA,
+afiliado sem "Publicidade", gancho longo, falta de CTA, preço sem data de verificação. Depois, conferir quadros à vista.
+Registro de aprendizados e checklist completo: seção 22 da Memória Operacional.
