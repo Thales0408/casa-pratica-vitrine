@@ -115,6 +115,7 @@ def main():
                 c = dict(c, midia=None)
             else:
                 cenas.append({"t0": t, "t1": t + dur, "head": c.get("titulo", ""),
+                              "idx": len(cenas), "tema": c.get("tema"), "ilu": c.get("ilustracao"),
                               "headDark": bool(c.get("titulo_escuro")),
                               "bg": "media" if c.get("midia") else "solid",
                               "caps": legendas(c.get("narracao", ""), t + 0.15, falado) if falado else []})

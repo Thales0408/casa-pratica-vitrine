@@ -9,6 +9,12 @@ html,body{margin:0;width:1080px;height:1920px;background:transparent;overflow:hi
 .full{position:absolute;inset:0;background:var(--green)}
 .head{position:absolute;left:84px;right:170px;top:300px;font-family:Brand,Inter,sans-serif;font-weight:800;color:var(--cream);font-size:118px;line-height:1.02;letter-spacing:-2px;text-shadow:0 6px 28px rgba(0,0,0,.35)}
 .head.dark{color:var(--ink);text-shadow:none}
+.full.creme{background:var(--cream)}.full.terra{background:var(--terra)}
+.blob{position:absolute;border-radius:50%;opacity:.13}
+.ilu{position:absolute;left:50%;top:1020px;width:620px;height:620px;margin:-310px 0 0 -310px}
+.ilu svg{width:100%;height:100%;filter:drop-shadow(0 18px 30px rgba(0,0,0,.18))}
+.head.terra .hl{background:var(--green)}
+
 .head .hl{background:var(--terra);color:#fff;padding:0 18px;border-radius:18px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
 .cap{position:absolute;left:70px;right:170px;bottom:430px;text-align:center}
 .cap span{display:inline;background:rgba(20,26,24,.82);color:#fff;font-size:58px;line-height:1.38;font-weight:600;padding:8px 20px;border-radius:14px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
@@ -27,6 +33,18 @@ html,body{margin:0;width:1080px;height:1920px;background:transparent;overflow:hi
 <script>
 // window.SPEC is injected: {dur, scenes:[{t0,t1,kind,head,headDark,caps:[{t0,t1,text}],bg}], tags:[...], end:{t0,title,cta,sub}}
 const root=document.getElementById('root');
+const C={g:'#2F5D50',c:'#F6F1E9',t:'#D98B5F',w:'#FFFFFF',o:'#F28C28',l:'#7FB069',y:'#F2C14E',b:'#BFD7EA'};
+const ILU={
+geladeira:`<svg viewBox="0 0 200 200"><rect x="50" y="10" width="100" height="180" rx="16" fill="${C.w}" stroke="${C.g}" stroke-width="6"/><line x1="50" y1="78" x2="150" y2="78" stroke="${C.g}" stroke-width="6"/><rect x="132" y="34" width="8" height="30" rx="4" fill="${C.g}"/><rect x="132" y="94" width="8" height="40" rx="4" fill="${C.g}"/><circle cx="80" cy="120" r="9" fill="${C.t}"/><rect x="66" y="146" width="30" height="16" rx="4" fill="${C.l}"/></svg>`,
+bagunca:`<svg viewBox="0 0 200 200"><rect x="40" y="20" width="120" height="165" rx="14" fill="${C.w}" stroke="${C.g}" stroke-width="6"/><rect x="58" y="60" width="34" height="26" rx="5" fill="${C.b}" transform="rotate(-18 75 73)"/><rect x="98" y="52" width="16" height="40" rx="5" fill="${C.t}" transform="rotate(22 106 72)"/><circle cx="125" cy="120" r="14" fill="${C.y}"/><rect x="60" y="112" width="40" height="22" rx="6" fill="${C.l}" transform="rotate(12 80 123)"/><rect x="88" y="145" width="44" height="18" rx="5" fill="${C.o}" transform="rotate(-10 110 154)"/><text x="150" y="40" font-size="40" font-weight="800" fill="${C.t}">?</text></svg>`,
+zonas:`<svg viewBox="0 0 200 200"><rect x="40" y="15" width="120" height="170" rx="14" fill="${C.w}" stroke="${C.g}" stroke-width="6"/><rect x="50" y="28" width="100" height="40" rx="6" fill="${C.b}"/><rect x="50" y="76" width="100" height="40" rx="6" fill="${C.y}"/><rect x="50" y="124" width="100" height="48" rx="6" fill="${C.l}"/><circle cx="62" cy="48" r="6" fill="${C.g}"/><circle cx="62" cy="96" r="6" fill="${C.g}"/><circle cx="62" cy="148" r="6" fill="${C.g}"/></svg>`,
+porta:`<svg viewBox="0 0 200 200"><rect x="30" y="15" width="80" height="170" rx="12" fill="${C.w}" stroke="${C.g}" stroke-width="6"/><path d="M110 15 L170 35 L170 175 L110 185 Z" fill="${C.c}" stroke="${C.g}" stroke-width="6"/><rect x="128" y="60" width="12" height="34" rx="4" fill="${C.t}"/><rect x="146" y="56" width="12" height="40" rx="4" fill="${C.l}"/><rect x="128" y="120" width="14" height="36" rx="5" fill="${C.o}"/><rect x="148" y="116" width="12" height="40" rx="4" fill="${C.b}"/><line x1="118" y1="100" x2="166" y2="104" stroke="${C.g}" stroke-width="5"/><line x1="118" y1="160" x2="166" y2="162" stroke="${C.g}" stroke-width="5"/></svg>`,
+gaveta:`<svg viewBox="0 0 200 200"><rect x="25" y="80" width="150" height="90" rx="14" fill="${C.w}" stroke="${C.g}" stroke-width="6"/><path d="M60 100 q-14 -40 18 -60 q8 30 -6 60z" fill="${C.l}"/><path d="M95 98 l40 -55 l14 10 l-40 50z" fill="${C.o}"/><path d="M135 43 l8 -14 l6 10" stroke="${C.l}" stroke-width="6" fill="none"/><circle cx="120" cy="100" r="16" fill="${C.y}"/><rect x="80" y="128" width="40" height="10" rx="5" fill="${C.g}"/></svg>`,
+potes:`<svg viewBox="0 0 200 200"><rect x="30" y="100" width="140" height="70" rx="12" fill="${C.b}" fill-opacity=".6" stroke="${C.g}" stroke-width="5"/><rect x="26" y="88" width="148" height="18" rx="7" fill="${C.t}"/><rect x="45" y="40" width="110" height="52" rx="10" fill="${C.b}" fill-opacity=".6" stroke="${C.g}" stroke-width="5"/><rect x="41" y="30" width="118" height="15" rx="6" fill="${C.g}"/><circle cx="70" cy="135" r="14" fill="${C.o}"/><circle cx="100" cy="140" r="12" fill="${C.l}"/><circle cx="128" cy="134" r="14" fill="${C.y}"/><rect x="62" y="58" width="76" height="22" rx="6" fill="${C.l}"/></svg>`,
+check:`<svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="80" fill="${C.l}"/><path d="M62 102 l26 26 l52 -56" stroke="${C.w}" stroke-width="16" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>`,
+relogio:`<svg viewBox="0 0 200 200"><circle cx="100" cy="105" r="75" fill="${C.w}" stroke="${C.g}" stroke-width="8"/><line x1="100" y1="105" x2="100" y2="60" stroke="${C.g}" stroke-width="8" stroke-linecap="round"/><line x1="100" y1="105" x2="135" y2="120" stroke="${C.t}" stroke-width="8" stroke-linecap="round"/><circle cx="100" cy="105" r="8" fill="${C.g}"/><rect x="85" y="14" width="30" height="14" rx="5" fill="${C.g}"/></svg>`,
+legumes:`<svg viewBox="0 0 200 200"><path d="M40 150 l70 -90 l20 16 l-74 86z" fill="${C.o}"/><path d="M110 60 l10 -26 M118 70 l24 -14 M114 64 l22 -22" stroke="${C.l}" stroke-width="7" stroke-linecap="round"/><path d="M120 120 q30 -40 50 0 q10 40 -25 50 q-35 -10 -25 -50z" fill="${C.l}"/><circle cx="70" cy="70" r="28" fill="${C.y}"/></svg>`
+};
 const esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
 const ease=x=>1-Math.pow(1-Math.min(Math.max(x,0),1),3);
 const fmt=s=>esc(s).replace(/\*(.+?)\*/g,'<span class="hl">$1</span>');
@@ -36,9 +54,16 @@ window.renderAt=function(t){
   for(const sc of S.scenes){
     if(t<sc.t0||t>=sc.t1) continue;
     const lt=t-sc.t0, k=ease(lt/0.35), out=ease((t-(sc.t1-0.25))/0.25);
-    if(sc.bg==='solid') h+='<div class="full"></div>';
-    if(sc.head){const y=(1-k)*60, o=k*(1-out);
-      h+=`<div class="head${sc.headDark?' dark':''}" style="opacity:${o};transform:translateY(${y}px) scale(${0.94+0.06*k})">${fmt(sc.head)}</div>`;}
+    const tema=sc.tema||['verde','creme','terra'][sc.idx%3];
+    if(sc.bg==='solid'){const w=ease(lt/0.3);
+      h+=`<div class="full ${tema}" style="clip-path:circle(${w*150}% at 0% 0%)"></div>`;
+      const bc=tema==='verde'?'#F6F1E9':'#2F5D50';
+      h+=`<div class="blob" style="background:${bc};width:700px;height:700px;left:${-200+40*Math.sin(t*0.8)}px;top:${1300+30*Math.cos(t*0.6)}px"></div>`;
+      h+=`<div class="blob" style="background:${bc};width:420px;height:420px;left:${820+30*Math.cos(t*0.7)}px;top:${520+40*Math.sin(t*0.5)}px"></div>`;}
+    if(sc.ilu && ILU[sc.ilu]){const ki=ease((lt-0.15)/0.45), fl=8*Math.sin(t*2.2);
+      h+=`<div class="ilu" style="opacity:${ki*(1-out)};transform:translateY(${(1-ki)*80+fl}px) scale(${0.7+0.3*ki}) rotate(${(1-ki)*-8}deg)">${ILU[sc.ilu]}</div>`;}
+    if(sc.head){const y=(1-k)*60, o=k*(1-out); const dark=sc.headDark||(sc.bg==='solid'&&tema==='creme');
+      h+=`<div class="head${dark?' dark':''}${tema==='terra'?' terra':''}" style="opacity:${o};transform:translateY(${y}px) scale(${0.94+0.06*k})">${fmt(sc.head)}</div>`;}
     for(const c of sc.caps||[]){ if(t<c.t0||t>=c.t1) continue; const kc=ease((t-c.t0)/0.18);
       h+=`<div class="cap" style="opacity:${kc};transform:translateY(${(1-kc)*24}px)"><span>${fmtCap(c.text)}</span></div>`;}
   }

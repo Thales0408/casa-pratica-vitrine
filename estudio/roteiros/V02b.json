@@ -1,0 +1,41 @@
+{
+  "id": "V02b",
+  "tags": [
+    "Voz gerada por IA"
+  ],
+  "cenas": [
+    {
+      "titulo": "Sua geladeira vive *bagunçada*?",
+      "narracao": "Sua geladeira vive bagunçada e a comida estraga antes da hora?",
+      "min": 2.5,
+      "ilustracao": "bagunca"
+    },
+    {
+      "titulo": "Divida por *zonas*",
+      "narracao": "O segredo é dividir por zonas, cada coisa no seu lugar.",
+      "ilustracao": "zonas"
+    },
+    {
+      "titulo": "Porta: *molhos e bebidas*",
+      "narracao": "A porta é a parte que mais varia de temperatura. Deixe ali molhos e bebidas.",
+      "ilustracao": "porta"
+    },
+    {
+      "titulo": "Gaveta: *verduras*",
+      "narracao": "Na gaveta de baixo, verduras e legumes.",
+      "ilustracao": "gaveta"
+    },
+    {
+      "titulo": "Potes *transparentes*",
+      "narracao": "E use potes transparentes para ver o que tem e não esquecer nada no fundo.",
+      "ilustracao": "potes"
+    }
+  ],
+  "final": {
+    "titulo": "Casa Prática Lab",
+    "cta": "Salve e siga para mais dicas",
+    "sub": "@casapraticalab_",
+    "narracao": "Salve para organizar hoje e siga para mais dicas.",
+    "dur": 3.0
+  }
+}
