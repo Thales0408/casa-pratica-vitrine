@@ -1,0 +1,36 @@
+{
+  "id": "V03",
+  "tags": [
+    "Voz gerada por IA"
+  ],
+  "cenas": [
+    {
+      "titulo": "Cadê a *tampa* desse pote?",
+      "narracao": "Abre o armário e nunca acha a tampa do pote certo?",
+      "min": 2.5,
+      "ilustracao": "armario"
+    },
+    {
+      "titulo": "Potes *encaixados*",
+      "narracao": "Primeiro, encaixe os potes por tamanho, um dentro do outro.",
+      "ilustracao": "potes"
+    },
+    {
+      "titulo": "Tampas *em pé*",
+      "narracao": "Depois, guarde as tampas em pé, lado a lado, como fichas de arquivo.",
+      "ilustracao": "tampas"
+    },
+    {
+      "titulo": "Sem par? *Separe*",
+      "narracao": "Pote sem tampa ou tampa sem pote? Tire do armário e reaproveite em outro lugar.",
+      "ilustracao": "check"
+    }
+  ],
+  "final": {
+    "titulo": "Casa Prática Lab",
+    "cta": "Salve e siga para mais dicas",
+    "sub": "@casapraticalab_",
+    "narracao": "Salve para arrumar hoje e siga para mais dicas.",
+    "dur": 3.0
+  }
+}

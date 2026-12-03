@@ -1,0 +1,41 @@
+{
+  "id": "V04",
+  "tags": [
+    "Voz gerada por IA"
+  ],
+  "cenas": [
+    {
+      "titulo": "Acorda com a *pia cheia*?",
+      "narracao": "Acorda e dá de cara com a pia cheia de louça?",
+      "min": 2.5,
+      "ilustracao": "pia"
+    },
+    {
+      "titulo": "*5 minutos* antes de dormir",
+      "narracao": "Separe só cinco minutos antes de dormir.",
+      "ilustracao": "relogio"
+    },
+    {
+      "titulo": "Louça *do dia*",
+      "narracao": "Lave a louça do dia e deixe secando no escorredor.",
+      "ilustracao": "escorredor"
+    },
+    {
+      "titulo": "Bancada *livre*",
+      "narracao": "Guarde o que ficou fora e deixe a bancada livre.",
+      "ilustracao": "bancada"
+    },
+    {
+      "titulo": "Manhã *sem bagunça*",
+      "narracao": "De manhã, a cozinha já está pronta pro café.",
+      "ilustracao": "check"
+    }
+  ],
+  "final": {
+    "titulo": "Casa Prática Lab",
+    "cta": "Salve e siga para mais dicas",
+    "sub": "@casapraticalab_",
+    "narracao": "Salve para testar hoje à noite e siga para mais dicas.",
+    "dur": 3.0
+  }
+}

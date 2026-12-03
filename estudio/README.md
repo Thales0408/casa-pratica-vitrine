@@ -22,4 +22,4 @@ Registro de aprendizados e checklist completo: seção 22 da Memória Operaciona
 ## Qualidade visual e comercial (seção 22.5 do Doc)
 Extraia quadros (`ffmpeg -i saida/<ID>.mp4 -vf "select='eq(n\,45)+eq(n\,150)+eq(n\,300)+eq(n\,440)+eq(n\,560)',scale=270:480,tile=5x1" -frames:v 1 quadros.png`)
 e dê nota 1–5 em estética, criatividade, clareza, retenção, demonstração de valor e conversão. Só publique com todas ≥ 4.
-Recursos do modelo: `"tema": "verde"|"creme"|"terra"` (alterna sozinho) e `"ilustracao"`: geladeira, bagunca, zonas, porta, gaveta, potes, check, relogio, legumes.
+Recursos do modelo: `"tema": "verde"|"creme"|"terra"` (alterna sozinho) e `"ilustracao"`: geladeira, bagunca, zonas, porta, gaveta, potes, check, relogio, legumes, tampas, armario, pia, escorredor, bancada.
