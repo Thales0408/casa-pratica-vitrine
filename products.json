@@ -2,14 +2,26 @@
   "atualizado_em": "2026-12-06",
   "fonte": "Biblioteca de Links de Afiliado (somente status ATIVO)",
   "regras": {
-    "imagem_fontes_permitidas": ["shopee_open_api", "propria"],
+    "imagem_fontes_permitidas": [
+      "shopee_open_api",
+      "propria"
+    ],
     "preco_validade_dias": 3,
     "categorias_min_produtos": 3
   },
   "categorias": [
-    { "id": "cozinha", "nome": "Cozinha" },
-    { "id": "limpeza", "nome": "Limpeza" },
-    { "id": "organizacao", "nome": "Organização" }
+    {
+      "id": "cozinha",
+      "nome": "Cozinha"
+    },
+    {
+      "id": "limpeza",
+      "nome": "Limpeza"
+    },
+    {
+      "id": "organizacao",
+      "nome": "Organização"
+    }
   ],
   "produtos": [
     {
@@ -27,6 +39,22 @@
       "preco_validado_em": "",
       "ativo": true,
       "validado_em": "2026-12-02"
+    },
+    {
+      "id": "SHP-0002",
+      "categoria": "cozinha",
+      "nome": "Omeleteira elétrica dupla",
+      "plataforma": "Shopee",
+      "link": "https://s.shopee.com.br/1CPlYBMls",
+      "item_id": "58257789013",
+      "loja_id": "",
+      "imagem": "",
+      "imagem_fonte": "",
+      "ilustracao": "omeleteira",
+      "preco": "",
+      "preco_validado_em": "",
+      "ativo": true,
+      "validado_em": "2026-12-03"
     }
   ]
 }
