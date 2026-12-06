@@ -1,0 +1,12 @@
+{
+  "id": "V05",
+  "tags": ["Voz gerada por IA"],
+  "cenas": [
+    {"titulo": "Vidro ou *plástico*?", "narracao": "Pote de vidro ou de plástico? Cada um ganha numa coisa.", "min": 2.5, "ilustracao": "potes"},
+    {"titulo": "Vidro: *esquentar*", "narracao": "Vidro não pega cheiro nem mancha, e vai bem pra esquentar comida.", "ilustracao": "potes"},
+    {"titulo": "Plástico: *levar junto*", "narracao": "Plástico é leve e não quebra, ideal pra marmita e lanche.", "ilustracao": "tampas"},
+    {"titulo": "Molho de tomate? *Vidro*", "narracao": "Molho de tomate mancha o plástico. Guarde no vidro.", "ilustracao": "geladeira"},
+    {"titulo": "Confira o *símbolo*", "narracao": "Antes do micro-ondas, confira se o pote tem o símbolo de uso no micro-ondas.", "ilustracao": "check"}
+  ],
+  "final": {"titulo": "Casa Prática Lab", "cta": "Siga para a parte 2", "sub": "@casapraticalab_", "narracao": "Qual você mais usa? Siga para a parte dois.", "dur": 3.0}
+}
