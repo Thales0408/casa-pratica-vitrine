@@ -1,60 +1,22 @@
 {
-  "atualizado_em": "2026-12-06",
+  "atualizado_em": "2026-12-02",
   "fonte": "Biblioteca de Links de Afiliado (somente status ATIVO)",
-  "regras": {
-    "imagem_fontes_permitidas": [
-      "shopee_open_api",
-      "propria"
-    ],
-    "preco_validade_dias": 3,
-    "categorias_min_produtos": 3
-  },
   "categorias": [
-    {
-      "id": "cozinha",
-      "nome": "Cozinha"
-    },
-    {
-      "id": "limpeza",
-      "nome": "Limpeza"
-    },
-    {
-      "id": "organizacao",
-      "nome": "Organização"
-    }
+    { "id": "cozinha", "nome": "Cozinha", "descricao": "Preparo mais rápido e bancada organizada." },
+    { "id": "limpeza", "nome": "Limpeza", "descricao": "Menos esforço na faxina do dia a dia." },
+    { "id": "organizacao", "nome": "Organização", "descricao": "Cada coisa no seu lugar." }
   ],
   "produtos": [
     {
       "id": "SHP-0001",
       "categoria": "cozinha",
-      "nome": "Cortador de legumes 16 em 1",
+      "nome": "Cortador de legumes multifuncional (14 a 16 em 1)",
+      "beneficio": "Fatia, rala e corta em cubos com lâminas trocáveis. Ajuda a adiantar o preparo de saladas e refogados.",
+      "dicas": ["Lave as lâminas logo após o uso", "Use o protetor de mão para cortes finos"],
       "plataforma": "Shopee",
       "link": "https://s.shopee.com.br/9V3MIPSdE5",
-      "item_id": "22798317554",
-      "loja_id": "406969593",
-      "imagem": "",
-      "imagem_fonte": "",
-      "ilustracao": "cortador",
-      "preco": "",
-      "preco_validado_em": "",
       "ativo": true,
       "validado_em": "2026-12-02"
-    },
-    {
-      "id": "SHP-0002",
-      "categoria": "cozinha",
-      "nome": "Omeleteira elétrica dupla",
-      "plataforma": "Shopee",
-      "link": "https://s.shopee.com.br/1CPlYBMls",
-      "item_id": "58257789013",
-      "loja_id": "",
-      "imagem": "",
-      "imagem_fonte": "",
-      "ilustracao": "omeleteira",
-      "preco": "",
-      "preco_validado_em": "",
-      "ativo": true,
-      "validado_em": "2026-12-03"
     }
   ]
 }
