@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-06",
+  "atualizado_em": "2026-12-07",
   "fonte": "Biblioteca de Links de Afiliado (somente status ATIVO)",
   "regras": {
     "imagem_fontes_permitidas": [
@@ -29,7 +29,7 @@
       "categoria": "cozinha",
       "nome": "Cortador de legumes 16 em 1",
       "plataforma": "Shopee",
-      "link": "https://s.shopee.com.br/9V3MIPSdE5",
+      "link": "https://s.shopee.com.br/6L6b4udqsb",
       "item_id": "22798317554",
       "loja_id": "406969593",
       "imagem": "",
@@ -38,23 +38,71 @@
       "preco": "",
       "preco_validado_em": "",
       "ativo": true,
-      "validado_em": "2026-12-02"
+      "validado_em": "2026-12-07"
     },
     {
       "id": "SHP-0002",
       "categoria": "cozinha",
       "nome": "Omeleteira elétrica dupla",
       "plataforma": "Shopee",
-      "link": "https://s.shopee.com.br/1CPlYBMls",
+      "link": "https://s.shopee.com.br/6AnAsbeUDa",
       "item_id": "58257789013",
-      "loja_id": "",
+      "loja_id": "729366575",
       "imagem": "",
       "imagem_fonte": "",
       "ilustracao": "omeleteira",
       "preco": "",
       "preco_validado_em": "",
       "ativo": true,
-      "validado_em": "2026-12-03"
+      "validado_em": "2026-12-07"
+    },
+    {
+      "id": "SHP-0003",
+      "categoria": "limpeza",
+      "nome": "Alvejante percarbonato sem cloro",
+      "link": "https://s.shopee.com.br/60TkgIf7YZ",
+      "item_id": "58260237454",
+      "loja_id": "1523913267",
+      "ilustracao": "alvejante",
+      "plataforma": "Shopee",
+      "imagem": "",
+      "imagem_fonte": "",
+      "preco": "",
+      "preco_validado_em": "",
+      "ativo": true,
+      "validado_em": "2026-12-07"
+    },
+    {
+      "id": "SHP-0006",
+      "categoria": "cozinha",
+      "nome": "Mini processador elétrico USB",
+      "link": "https://s.shopee.com.br/5qAKTzfktY",
+      "item_id": "20525587283",
+      "loja_id": "807581166",
+      "ilustracao": "processador",
+      "plataforma": "Shopee",
+      "imagem": "",
+      "imagem_fonte": "",
+      "preco": "",
+      "preco_validado_em": "",
+      "ativo": true,
+      "validado_em": "2026-12-07"
+    },
+    {
+      "id": "SHP-0008",
+      "categoria": "cozinha",
+      "nome": "Garrafa térmica inox 500 ml",
+      "link": "https://s.shopee.com.br/5fquHggOEX",
+      "item_id": "58201698463",
+      "loja_id": "472202601",
+      "ilustracao": "garrafa",
+      "plataforma": "Shopee",
+      "imagem": "",
+      "imagem_fonte": "",
+      "preco": "",
+      "preco_validado_em": "",
+      "ativo": true,
+      "validado_em": "2026-12-07"
     }
   ]
 }
