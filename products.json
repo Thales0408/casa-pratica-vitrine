@@ -53,8 +53,10 @@
       "ilustracao": "omeleteira",
       "preco": "",
       "preco_validado_em": "",
-      "ativo": true,
-      "validado_em": "2026-12-07"
+      "ativo": false,
+      "validado_em": "2026-12-07",
+      "suspenso_motivo": "Esgotado (127V e 220V indisponíveis) na leitura de 08/12/2026 15h; reativar após revalidar estoque no painel",
+      "suspenso_em": "2026-12-09"
     },
     {
       "id": "SHP-0003",
