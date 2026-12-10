@@ -1,0 +1,41 @@
+{
+  "id": "V06",
+  "tags": [
+    "Voz gerada por IA"
+  ],
+  "cenas": [
+    {
+      "titulo": "Vidro *trincou*?",
+      "narracao": "Parte dois: o pote de vidro trincou do nada?",
+      "ilustracao": "choque",
+      "min": 2.5
+    },
+    {
+      "titulo": "Choque *térmico*",
+      "narracao": "Mudança brusca de temperatura pode trincar o vidro.",
+      "ilustracao": "choque"
+    },
+    {
+      "titulo": "Deixe *esfriar*",
+      "narracao": "Antes de levar ao freezer, deixe a comida esfriar.",
+      "ilustracao": "relogio"
+    },
+    {
+      "titulo": "Plástico: veja o *símbolo*",
+      "narracao": "No plástico, confira se o pote indica uso no freezer.",
+      "ilustracao": "freezer"
+    },
+    {
+      "titulo": "Freezer → forno? *Não*",
+      "narracao": "E não passe o vidro direto do freezer pro forno quente.",
+      "ilustracao": "check"
+    }
+  ],
+  "final": {
+    "titulo": "Casa Prática Lab",
+    "cta": "Salve e siga para mais",
+    "sub": "@casapraticalab_",
+    "narracao": "Salve pra não esquecer e siga pra mais comparações.",
+    "dur": 3.0
+  }
+}
