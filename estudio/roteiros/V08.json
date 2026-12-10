@@ -1,0 +1,41 @@
+{
+  "id": "V08",
+  "tags": [
+    "Voz gerada por IA"
+  ],
+  "cenas": [
+    {
+      "titulo": "Comida *vencida* no fundo?",
+      "narracao": "Sempre acha comida vencida no fundo do armário?",
+      "ilustracao": "armario",
+      "min": 2.5
+    },
+    {
+      "titulo": "Novo vai *atrás*",
+      "narracao": "Comprou? Coloque o novo atrás e puxe o antigo pra frente.",
+      "ilustracao": "despensa"
+    },
+    {
+      "titulo": "Validade *à vista*",
+      "narracao": "Deixe a data de validade virada pra frente.",
+      "ilustracao": "relogio"
+    },
+    {
+      "titulo": "Junte por *tipo*",
+      "narracao": "Agrupe por tipo: grãos, massas, enlatados. Fica fácil ver o que falta.",
+      "ilustracao": "cesto"
+    },
+    {
+      "titulo": "Acabou? *Anote*",
+      "narracao": "Acabou alguma coisa? Anote na hora na lista de compras.",
+      "ilustracao": "check"
+    }
+  ],
+  "final": {
+    "titulo": "Casa Prática Lab",
+    "cta": "Salve e siga para mais dicas",
+    "sub": "@casapraticalab_",
+    "narracao": "Salve pra arrumar hoje e siga pra mais dicas.",
+    "dur": 3.0
+  }
+}

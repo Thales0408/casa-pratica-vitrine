@@ -17,7 +17,8 @@ path = sys.argv[2]
 site = json.load(open(path))
 mud = []
 for p in site['produtos']:
-    l = lib.get(p['id'])
+    # A28: a versão Vitrine (sufixo V, sub_id2=Vitrine) prevalece sobre a linha original
+    l = lib.get(p['id'] + 'V') or lib.get(p['id'])
     novo = bool(l) and l['status'].upper().startswith('ATIVO') and bool(OK.match(l['link_afiliado'].strip()))
     if l and novo and l['link_afiliado'].strip() != p['link']:
         p['link'] = l['link_afiliado'].strip(); mud.append(f"{p['id']}: link atualizado")
