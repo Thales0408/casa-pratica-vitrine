@@ -9,6 +9,10 @@ novos (texto e categoria são curados à mão); só desativa/reativa e atualiza 
 """
 import json, re, sys, datetime
 OK = re.compile(r'^https://(s\.shopee\.com\.br|shope\.ee|meli\.la|mercadolivre\.com/sec)/')
+# Produtos cuja linha original na Biblioteca é de outro canal (SHP-0001 = MetaAds, A03):
+# só podem usar a linha Vitrine (sufixo V). Sem ela ou com ela suspensa, ficam inativos
+# sem trocar nem apagar o link (A28 + trava CPL-A28 da Lume, 10/12).
+EXIGE_V = {'SHP-0001'}
 rows = json.load(open(sys.argv[1]))
 rows = rows.get('values', rows) if isinstance(rows, dict) else rows
 head, *data = rows
@@ -18,7 +22,7 @@ site = json.load(open(path))
 mud = []
 for p in site['produtos']:
     # A28: a versão Vitrine (sufixo V, sub_id2=Vitrine) prevalece sobre a linha original
-    l = lib.get(p['id'] + 'V') or lib.get(p['id'])
+    l = lib.get(p['id'] + 'V') if p['id'] in EXIGE_V else (lib.get(p['id'] + 'V') or lib.get(p['id']))
     novo = bool(l) and l['status'].upper().startswith('ATIVO') and bool(OK.match(l['link_afiliado'].strip()))
     if l and novo and l['link_afiliado'].strip() != p['link']:
         p['link'] = l['link_afiliado'].strip(); mud.append(f"{p['id']}: link atualizado")
