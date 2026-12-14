@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-07",
+  "atualizado_em": "2026-12-14",
   "fonte": "Biblioteca de Links de Afiliado (somente status ATIVO)",
   "regras": {
     "imagem_fontes_permitidas": [
@@ -21,6 +21,10 @@
     {
       "id": "organizacao",
       "nome": "Organização"
+    },
+    {
+      "id": "decoracao",
+      "nome": "Decoração"
     }
   ],
   "produtos": [
@@ -105,6 +109,23 @@
       "preco_validado_em": "",
       "ativo": true,
       "validado_em": "2026-12-07"
+    },
+    {
+      "id": "SHP-0020",
+      "categoria": "decoracao",
+      "nome": "Cascata cortina 300 LEDs 3x3 m",
+      "plataforma": "Shopee",
+      "link": "https://s.shopee.com.br/4Vf83i6Zvu",
+      "item_id": "58215800426",
+      "loja_id": "1531785174",
+      "imagem": "",
+      "imagem_fonte": "",
+      "ilustracao": "cascata",
+      "preco": "",
+      "preco_validado_em": "",
+      "ativo": true,
+      "validado_em": "2026-12-14",
+      "sazonal_ate": "2026-12-25"
     }
   ]
 }
