@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-14",
+  "atualizado_em": "2026-12-16",
   "fonte": "Biblioteca de Links de Afiliado (somente status ATIVO)",
   "regras": {
     "imagem_fontes_permitidas": [
@@ -25,6 +25,10 @@
     {
       "id": "decoracao",
       "nome": "Decoração"
+    },
+    {
+      "id": "cama",
+      "nome": "Cama e banho"
     }
   ],
   "produtos": [
@@ -126,6 +130,22 @@
       "ativo": true,
       "validado_em": "2026-12-14",
       "sazonal_ate": "2026-12-25"
+    },
+    {
+      "id": "SHP-0021",
+      "categoria": "cama",
+      "nome": "Manta microfibra casal",
+      "plataforma": "Shopee",
+      "link": "https://s.shopee.com.br/W92U0qNnh",
+      "item_id": "22394942664",
+      "loja_id": "1526576446",
+      "imagem": "",
+      "imagem_fonte": "",
+      "ilustracao": "manta",
+      "preco": "",
+      "preco_validado_em": "",
+      "ativo": true,
+      "validado_em": "2026-12-16"
     }
   ]
 }
