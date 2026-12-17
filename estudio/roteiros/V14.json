@@ -1,0 +1,41 @@
+{
+  "id": "V14",
+  "tags": [
+    "Voz gerada por IA"
+  ],
+  "cenas": [
+    {
+      "titulo": "Bancada sempre *lotada*?",
+      "narracao": "A bancada da cozinha vive lotada?",
+      "ilustracao": "bancada",
+      "min": 2.5
+    },
+    {
+      "titulo": "Só o de *todo dia*",
+      "narracao": "Em cima, só o que você usa todo dia, como a cafeteira e a tábua.",
+      "ilustracao": "bancada"
+    },
+    {
+      "titulo": "O resto no *armário*",
+      "narracao": "O que sai uma vez por semana mora no armário.",
+      "ilustracao": "armario"
+    },
+    {
+      "titulo": "Temperos na *bandeja*",
+      "narracao": "Óleo, sal e temperos juntos numa bandeja: pra limpar, é só levantar.",
+      "ilustracao": "bandeja"
+    },
+    {
+      "titulo": "Usou, *guardou*",
+      "narracao": "Usou? Limpa e devolve na hora.",
+      "ilustracao": "check"
+    }
+  ],
+  "final": {
+    "titulo": "Casa Prática Lab",
+    "cta": "Salve e siga para mais dicas",
+    "sub": "@casapraticalab_",
+    "narracao": "Salva e segue pra mais dicas de cozinha.",
+    "dur": 3.0
+  }
+}

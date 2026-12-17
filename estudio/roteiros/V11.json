@@ -1,0 +1,42 @@
+{
+  "id": "V11",
+  "tags": [
+    "Publicidade",
+    "Voz gerada por IA"
+  ],
+  "cenas": [
+    {
+      "titulo": "Pano de prato *encardido*?",
+      "narracao": "Pano de prato encardido? Dá pra cuidar sem usar cloro.",
+      "ilustracao": "pano",
+      "min": 2.5
+    },
+    {
+      "titulo": "Lave *separado*",
+      "narracao": "Lave os panos de prato separados das roupas e das toalhas.",
+      "ilustracao": "pano"
+    },
+    {
+      "titulo": "Molho *sem cloro*",
+      "narracao": "Para clarear, deixe de molho com alvejante sem cloro, na dose indicada na embalagem.",
+      "ilustracao": "alvejante"
+    },
+    {
+      "titulo": "Enxágue e *seque*",
+      "narracao": "Depois enxágue bem e seque o pano estendido, de preferência ao sol.",
+      "ilustracao": "check"
+    },
+    {
+      "titulo": "Troque *todo dia*",
+      "narracao": "E troque o pano em uso todo dia.",
+      "ilustracao": "pano"
+    }
+  ],
+  "final": {
+    "titulo": "Casa Prática Lab",
+    "cta": "Link na bio",
+    "sub": "Alvejante sem cloro na vitrine",
+    "narracao": "O alvejante sem cloro está na nossa vitrine. Link na bio.",
+    "dur": 3.0
+  }
+}

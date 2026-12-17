@@ -1,0 +1,36 @@
+{
+  "id": "V12",
+  "tags": [
+    "Voz gerada por IA"
+  ],
+  "cenas": [
+    {
+      "titulo": "Redondo ou *quadrado*?",
+      "narracao": "Pote redondo ou quadrado? Na geladeira, faz diferença.",
+      "ilustracao": "potes",
+      "min": 2.5
+    },
+    {
+      "titulo": "Redondo: *sobra canto*",
+      "narracao": "O redondo deixa espaço perdido nos cantos, entre um pote e outro.",
+      "ilustracao": "potes"
+    },
+    {
+      "titulo": "Quadrado: *encaixa*",
+      "narracao": "O quadrado encosta no vizinho e aproveita melhor a prateleira.",
+      "ilustracao": "quadrado"
+    },
+    {
+      "titulo": "Mesma linha *empilha*",
+      "narracao": "E potes da mesma linha empilham sem escorregar.",
+      "ilustracao": "check"
+    }
+  ],
+  "final": {
+    "titulo": "Casa Prática Lab",
+    "cta": "Comente: redondo ou quadrado?",
+    "sub": "@casapraticalab_",
+    "narracao": "Qual você usa mais? Conta nos comentários.",
+    "dur": 3.0
+  }
+}
