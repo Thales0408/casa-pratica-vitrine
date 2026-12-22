@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16",
+  "atualizado_em": "2026-12-22",
   "fonte": "Biblioteca de Links de Afiliado (somente status ATIVO)",
   "regras": {
     "imagem_fontes_permitidas": [
@@ -146,6 +146,22 @@
       "preco_validado_em": "",
       "ativo": true,
       "validado_em": "2026-12-16"
+    },
+    {
+      "id": "MLB-0003",
+      "categoria": "organizacao",
+      "nome": "Kit 3 cestos de bambu com forro",
+      "plataforma": "Mercado Livre",
+      "link": "https://meli.la/1UgA9Ag",
+      "item_id": "MLB80820650",
+      "loja_id": "NANY PINK",
+      "imagem": "",
+      "imagem_fonte": "",
+      "ilustracao": "cestos",
+      "preco": "",
+      "preco_validado_em": "",
+      "ativo": true,
+      "validado_em": "2026-12-22"
     }
   ]
 }
