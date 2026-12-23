@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-22",
+  "atualizado_em": "2026-12-23",
   "fonte": "Biblioteca de Links de Afiliado (somente status ATIVO)",
   "regras": {
     "imagem_fontes_permitidas": [
@@ -162,6 +162,54 @@
       "preco_validado_em": "",
       "ativo": true,
       "validado_em": "2026-12-22"
+    },
+    {
+      "id": "MLB-0004",
+      "categoria": "organizacao",
+      "nome": "Kit 10 potes com trava 750 ml",
+      "plataforma": "Mercado Livre",
+      "link": "https://meli.la/2FftUpH",
+      "item_id": "MLB74912596",
+      "loja_id": "Diasoul",
+      "imagem": "",
+      "imagem_fonte": "",
+      "ilustracao": "potes",
+      "preco": "",
+      "preco_validado_em": "",
+      "ativo": true,
+      "validado_em": "2026-12-23"
+    },
+    {
+      "id": "MLB-0005",
+      "categoria": "organizacao",
+      "nome": "Porta-ovos duplo com gavetas",
+      "plataforma": "Mercado Livre",
+      "link": "https://meli.la/2SXBjqh",
+      "item_id": "MLB79393221",
+      "loja_id": "Kururuá",
+      "imagem": "",
+      "imagem_fonte": "",
+      "ilustracao": "ovos",
+      "preco": "",
+      "preco_validado_em": "",
+      "ativo": true,
+      "validado_em": "2026-12-23"
+    },
+    {
+      "id": "SHP-0023",
+      "categoria": "cozinha",
+      "nome": "Garrafa térmica inox com capa",
+      "plataforma": "Shopee",
+      "link": "https://s.shopee.com.br/7fcOBRZh0t",
+      "item_id": "23698786124",
+      "loja_id": "406969593",
+      "imagem": "",
+      "imagem_fonte": "",
+      "ilustracao": "garrafao",
+      "preco": "",
+      "preco_validado_em": "",
+      "ativo": true,
+      "validado_em": "2026-12-23"
     }
   ]
 }
