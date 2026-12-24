@@ -1,0 +1,41 @@
+{
+  "id": "V13",
+  "tags": [
+    "Voz gerada por IA"
+  ],
+  "cenas": [
+    {
+      "titulo": "Casa em ordem em *2027*?",
+      "narracao": "Quer a casa em ordem em 2027 sem perder o fim de semana?",
+      "ilustracao": "calendario",
+      "min": 2.5
+    },
+    {
+      "titulo": "*15 minutos* por dia",
+      "narracao": "Separe só quinze minutos por dia, com alarme no celular.",
+      "ilustracao": "relogio"
+    },
+    {
+      "titulo": "Um *cômodo* por dia",
+      "narracao": "Um cômodo por dia: segunda a cozinha, terça o banheiro, e assim por diante.",
+      "ilustracao": "calendario"
+    },
+    {
+      "titulo": "Comece pelo *lixo*",
+      "narracao": "Comece tirando o que é lixo e o que não pertence àquele lugar.",
+      "ilustracao": "bagunca"
+    },
+    {
+      "titulo": "Tocou? *Pare*",
+      "narracao": "Tocou o alarme, parou. Amanhã tem mais.",
+      "ilustracao": "check"
+    }
+  ],
+  "final": {
+    "titulo": "Casa Prática Lab",
+    "cta": "Salve e siga para mais dicas",
+    "sub": "@casapraticalab_",
+    "narracao": "Salva pra começar na segunda e segue pra mais dicas.",
+    "dur": 3.0
+  }
+}
