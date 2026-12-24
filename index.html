@@ -141,9 +141,16 @@ footer p{margin:0 0 6px}
       + '<div class="loja">'+em(p)+' '+esc(p.plataforma)+'</div></div></article>';
   }
 
+  // Item sazonal sai sozinho no dia seguinte a sazonal_ate (fim do dia em Brasília)
+  function noPrazo(p){
+    if(!p.sazonal_ate) return true;
+    var f = new Date(p.sazonal_ate + 'T23:59:59-03:00');
+    return isNaN(f) || Date.now() <= f.getTime();
+  }
+
   function render(data){
     var regras = data.regras || {};
-    var itens = (data.produtos||[]).filter(function(p){return p.ativo === true && linkOk(p.link);});
+    var itens = (data.produtos||[]).filter(function(p){return p.ativo === true && noPrazo(p) && linkOk(p.link);});
     var grid = document.getElementById('grid');
     document.getElementById('count').textContent = itens.length ? itens.length + (itens.length === 1 ? ' produto' : ' produtos') : '';
     if(!itens.length){ grid.innerHTML = '<p class="vazio">Novos achados em breve. Acompanhe no Instagram.</p>'; return; }
