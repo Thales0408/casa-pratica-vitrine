@@ -1,0 +1,41 @@
+{
+  "id": "V17",
+  "tags": [
+    "Voz gerada por IA"
+  ],
+  "cenas": [
+    {
+      "titulo": "Roupa *não seca* na chuva?",
+      "narracao": "Choveu a semana toda e a roupa não seca?",
+      "ilustracao": "chuva",
+      "min": 2.5
+    },
+    {
+      "titulo": "Centrifugue *de novo*",
+      "narracao": "Centrifugue mais uma vez: a roupa sai com menos água.",
+      "ilustracao": "maquina"
+    },
+    {
+      "titulo": "Deixe *espaço*",
+      "narracao": "No varal, deixe um espaço entre as peças pro ar passar.",
+      "ilustracao": "varal"
+    },
+    {
+      "titulo": "Ligue o *ventilador*",
+      "narracao": "Aponte o ventilador pro varal, com a janela aberta se der.",
+      "ilustracao": "ventilador"
+    },
+    {
+      "titulo": "Só guarde *bem seca*",
+      "narracao": "E só guarde quando estiver bem seca, pra não dar cheiro.",
+      "ilustracao": "check"
+    }
+  ],
+  "final": {
+    "titulo": "Casa Prática Lab",
+    "cta": "Salve para dias de chuva",
+    "sub": "@casapraticalab_",
+    "narracao": "Salva pro próximo dia de chuva.",
+    "dur": 3.0
+  }
+}

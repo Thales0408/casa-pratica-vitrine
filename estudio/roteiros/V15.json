@@ -1,0 +1,41 @@
+{
+  "id": "V15",
+  "tags": [
+    "Voz gerada por IA"
+  ],
+  "cenas": [
+    {
+      "titulo": "Marmita *a semana toda*?",
+      "narracao": "Marmita pra semana toda na geladeira? Melhor não.",
+      "ilustracao": "marmita",
+      "min": 2.5
+    },
+    {
+      "titulo": "Até 3 dias: *geladeira*",
+      "narracao": "Na geladeira, deixe só o que vai comer em até três dias.",
+      "ilustracao": "geladeira"
+    },
+    {
+      "titulo": "O resto: *freezer*",
+      "narracao": "O resto vai pro freezer no mesmo dia, em porções individuais.",
+      "ilustracao": "freezer"
+    },
+    {
+      "titulo": "Tampa e *data*",
+      "narracao": "Use pote bem fechado e anote a data na tampa.",
+      "ilustracao": "etiqueta"
+    },
+    {
+      "titulo": "Descongele *na geladeira*",
+      "narracao": "Na véspera, passe a próxima do freezer pra geladeira.",
+      "ilustracao": "relogio"
+    }
+  ],
+  "final": {
+    "titulo": "Casa Prática Lab",
+    "cta": "Salve para o domingo",
+    "sub": "@casapraticalab_",
+    "narracao": "Salva pra usar no próximo domingo.",
+    "dur": 3.0
+  }
+}
