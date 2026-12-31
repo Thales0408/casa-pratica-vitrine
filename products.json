@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-23",
+  "atualizado_em": "2026-12-31",
   "fonte": "Biblioteca de Links de Afiliado (somente status ATIVO)",
   "regras": {
     "imagem_fontes_permitidas": [
@@ -127,7 +127,7 @@
       "ilustracao": "cascata",
       "preco": "",
       "preco_validado_em": "",
-      "ativo": true,
+      "ativo": false,
       "validado_em": "2026-12-14",
       "sazonal_ate": "2026-12-25"
     },
