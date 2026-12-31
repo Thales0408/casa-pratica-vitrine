@@ -1,0 +1,38 @@
+{
+  "id": "V19",
+  "tags": [
+    "Publicidade",
+    "Voz gerada por IA"
+  ],
+  "afiliado": true,
+  "cenas": [
+    {
+      "titulo": "Só *enxágua* a garrafa?",
+      "narracao": "Você só enxágua a garrafa de água? Isso não basta.",
+      "ilustracao": "garrafasuja",
+      "min": 2.5
+    },
+    {
+      "titulo": "Lave *todo dia*",
+      "narracao": "Lave todo dia, com água, detergente neutro e uma escova própria.",
+      "ilustracao": "escova"
+    },
+    {
+      "titulo": "Desmonte a *tampa*",
+      "narracao": "Desmonte a tampa e lave também a borracha, se ela sair.",
+      "ilustracao": "tampasolta"
+    },
+    {
+      "titulo": "Seque *aberta*",
+      "narracao": "Deixe secar com as peças separadas, e guarde a garrafa aberta.",
+      "ilustracao": "secaraberta"
+    }
+  ],
+  "final": {
+    "titulo": "Casa Prática Lab",
+    "cta": "Link na bio",
+    "sub": "Garrafa térmica de inox na vitrine",
+    "narracao": "Vai trocar a sua na volta às aulas? Tem garrafa térmica de inox na vitrine. Link na bio.",
+    "dur": 3.0
+  }
+}

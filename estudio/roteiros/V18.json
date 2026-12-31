@@ -1,0 +1,43 @@
+{
+  "id": "V18",
+  "tags": [
+    "Publicidade",
+    "Voz gerada por IA"
+  ],
+  "afiliado": true,
+  "cenas": [
+    {
+      "titulo": "Ovo na *porta* da geladeira?",
+      "narracao": "Ovo na porta da geladeira? Melhor não.",
+      "ilustracao": "ovosporta",
+      "min": 2.5
+    },
+    {
+      "titulo": "A temperatura *varia*",
+      "narracao": "Ali a temperatura varia toda vez que você abre.",
+      "ilustracao": "termometro"
+    },
+    {
+      "titulo": "Prateleira *de dentro*",
+      "narracao": "Guarde na prateleira de dentro, na embalagem ou num porta-ovos.",
+      "ilustracao": "portaovos"
+    },
+    {
+      "titulo": "Anote a *validade*",
+      "narracao": "Tirou da embalagem? Anote a validade e deixe junto.",
+      "ilustracao": "validade"
+    },
+    {
+      "titulo": "Não *lave* antes",
+      "narracao": "E não lave antes de guardar: a umidade pode prejudicar a proteção da casca.",
+      "ilustracao": "ovoagua"
+    }
+  ],
+  "final": {
+    "titulo": "Casa Prática Lab",
+    "cta": "Salve e siga para mais dicas",
+    "sub": "@casapraticalab_",
+    "narracao": "Salve essa dica e siga a Casa Prática Lab.",
+    "dur": 3.0
+  }
+}
