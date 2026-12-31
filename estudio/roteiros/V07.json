@@ -1,0 +1,36 @@
+{
+  "id": "V07",
+  "tags": [
+    "Voz gerada por IA"
+  ],
+  "cenas": [
+    {
+      "titulo": "Cesto ou *caixa*?",
+      "narracao": "Cesto aberto ou caixa com tampa? Depende do que você guarda.",
+      "ilustracao": "cesto",
+      "min": 2.5
+    },
+    {
+      "titulo": "Uso diário: *cesto*",
+      "narracao": "O que você pega todo dia fica no cesto aberto. Pegou, usou, devolveu.",
+      "ilustracao": "cesto"
+    },
+    {
+      "titulo": "Pouco uso: *caixa*",
+      "narracao": "O que sai pouco vai na caixa com tampa, protegido do pó.",
+      "ilustracao": "caixa"
+    },
+    {
+      "titulo": "Etiqueta *na frente*",
+      "narracao": "Caixa fechada pede etiqueta, senão você esquece o que tem dentro.",
+      "ilustracao": "check"
+    }
+  ],
+  "final": {
+    "titulo": "Casa Prática Lab",
+    "cta": "Comente: cesto ou caixa?",
+    "sub": "@casapraticalab_",
+    "narracao": "Cesto ou caixa: qual você usa mais? Conta nos comentários.",
+    "dur": 3.0
+  }
+}

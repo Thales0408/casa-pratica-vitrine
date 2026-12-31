@@ -1,0 +1,36 @@
+{
+  "id": "V10",
+  "tags": [
+    "Voz gerada por IA"
+  ],
+  "cenas": [
+    {
+      "titulo": "Gaveta *emperrando*?",
+      "narracao": "Gaveta de talheres sempre emperrando?",
+      "ilustracao": "bagunca",
+      "min": 2.5
+    },
+    {
+      "titulo": "Tire o que *sobra*",
+      "narracao": "Tire o que não é talher: pregador, elástico, pilha.",
+      "ilustracao": "armario"
+    },
+    {
+      "titulo": "Divisória por *tipo*",
+      "narracao": "Use divisórias: garfo, faca e colher, cada um no seu espaço.",
+      "ilustracao": "talheres"
+    },
+    {
+      "titulo": "Mais usado *na frente*",
+      "narracao": "O que você usa todo dia fica na frente da gaveta.",
+      "ilustracao": "check"
+    }
+  ],
+  "final": {
+    "titulo": "Casa Prática Lab",
+    "cta": "Salve e siga para mais dicas",
+    "sub": "@casapraticalab_",
+    "narracao": "Salve e siga pra mais dicas rápidas.",
+    "dur": 3.0
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "V16",
+  "tags": [
+    "Voz gerada por IA"
+  ],
+  "cenas": [
+    {
+      "titulo": "Geladeira com *cheiro ruim*?",
+      "narracao": "Abriu a geladeira e veio aquele cheiro?",
+      "ilustracao": "cheiro",
+      "min": 2.5
+    },
+    {
+      "titulo": "Tire o *vencido*",
+      "narracao": "Primeiro, tire o que venceu ou estragou.",
+      "ilustracao": "bagunca"
+    },
+    {
+      "titulo": "Limpe o *respingo*",
+      "narracao": "Limpe os respingos com água e bicarbonato, e seque bem.",
+      "ilustracao": "limpar"
+    },
+    {
+      "titulo": "Tudo *fechado*",
+      "narracao": "Guarde cebola, queijo e sobras em pote fechado.",
+      "ilustracao": "potes"
+    },
+    {
+      "titulo": "Bicarbonato *aberto*",
+      "narracao": "E deixe um potinho aberto com bicarbonato numa prateleira.",
+      "ilustracao": "bicarbonato"
+    }
+  ],
+  "final": {
+    "titulo": "Casa Prática Lab",
+    "cta": "Salve e siga para mais dicas",
+    "sub": "@casapraticalab_",
+    "narracao": "Salva e segue pra mais dicas de cozinha.",
+    "dur": 3.0
+  }
+}

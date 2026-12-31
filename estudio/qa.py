@@ -5,7 +5,7 @@ Uso: python3 estudio/qa.py estudio/saida/V02.mp4 [estudio/roteiros/V02.json]
 Sai com código 1 e lista os problemas se algo estiver fora do padrão.
 Critérios vêm da seção 22 da Memória Operacional (aprendizados A06, A07, A10).
 """
-import json, re, subprocess, sys
+import json, os, re, subprocess, sys
 
 def probe(p):
     r = subprocess.run(["ffprobe", "-v", "error", "-show_entries",
@@ -34,6 +34,10 @@ def main():
         mv = loudness(v)
         if mv is None or mv < -30: erros.append(f"áudio muito baixo ou mudo (média {mv} dB)")
     if len(sys.argv) > 2:
+        # A34: render que falhou deixa o MP4 antigo no lugar; o vídeo precisa ser mais novo que as fontes
+        fontes = [sys.argv[2], os.path.join(os.path.dirname(os.path.abspath(__file__)), "overlay.html")]
+        if any(os.path.getmtime(f) > os.path.getmtime(v) for f in fontes):
+            erros.append("A34 vídeo mais antigo que o roteiro ou o modelo: renderize de novo")
         r = json.load(open(sys.argv[2]))
         tags = [t.lower() for t in r.get("tags", [])]
         tem_voz = any(c.get("narracao") for c in r["cenas"]) or (r.get("final") or {}).get("narracao")
